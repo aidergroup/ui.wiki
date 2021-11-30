@@ -1,6 +1,9 @@
 # Overview
 Every year the trustee needs to submit a årsredogörelse. Which contains all contacts that has been made between the trustee and the principal.  It also contains information about the principals situation and often a driving log.
 
+## Period
+Usually every trustee sends in a årsräkning for the whole year. So for example: 2021-01-01 -> 2021-12-31.
+
 ## Fee (Arvode)
 The årsredogörelse is used to calculate how much economic compensation the trustee should get. The calculation is done by the municipality based on some values defined by the municipality. Refer to Sveriges Kommuner och Regioner (SKR) document listed [here](https://skr.se/skr/tjanster/cirkular/cirkular/2018/arvodenochersattningartillformyndaregodemanochforvaltare.25594.html) for more explanation how the fee is calculated.
 
