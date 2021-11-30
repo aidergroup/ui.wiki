@@ -10,6 +10,8 @@ Usually every trustee sends in a årsräkning for the whole year. So for example
 ## In Aider
 At Aider we create a .pdf file based on the data that the user have generated in the Aider web app or mobile app. In the future we will be able to send a årsräkning from our API directly into our partner [Peribon](https://peribon.se/) system Överförmyndarsystemet (ÖFS). Which the Chief Guardians use in the municipalities.
 
+The user then uses our generated .pdf to send to the municipality in the way they see fit. The advantage of this solution is that any user in any municipality can use Aider. Because we're not depended that the municipality uses ÖFS.
+
 ## Examples
 Here are some examples for a årsräkning. Almost every municipality has their own .pdf or excel file for their årsräkning. Of course we will not try to create a template for every single one. We often refer to how Stockholm City does their because we find theirs to be pretty good.
 
