@@ -11,6 +11,6 @@ The system for handling Goda Män/Förvaltare contains alot of vocabulary, here 
 # Documents that God Man/Förvaltare needs to submit to the municipality
 | Swe            | Eng        | Explanation                                                                                                                                                        |
 |----------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Årsräkning     | report     | Economic report submitted by the trustee every year. Usually between 1 januari to last december                                                                    |
+| Årsräkning     | report     | Economic report submitted by the trustee every year. Usually between 1 januari and 31 december                                                                    |
 | Sluträkning    | end report | Economic report needed to be submitted if for example the principal passes or the assignment for a trustee ends. Period can be between any dates of the same year. |
 | Årsredogörelse | report     | Report submittet by the trustee regarding contacts between the trustee and principal. The principals current situation is also outlined.                           |
