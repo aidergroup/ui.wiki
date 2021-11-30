@@ -30,4 +30,5 @@ This part is about representing the principals interests in different situations
 * Representation of principal in inheritance issues
 
 ## Links
+* [Uppgifter som god man](https://godman.stockholm/du-som-ar-god-man/uppgifter-god-man-forvaltare/)
 * [Overview in english](https://rfs.se/wp-content/uploads/2018/08/Rollkoll_EN_2015-12-21.pdf)
