@@ -5,7 +5,7 @@ The assignment of being a godman/förvaltare consists of these three areas:
 3. Protection of interests (Bevaka rätt)
 
 ## Property Management
-This is the economic part of the assignment. If a trustee has this area in their assignment, they need to submit a årsräkning.
+This is the economic part of the assignment. If a trustee has this area in their assignment, they need to submit a [årsräkning](https://github.com/aidergroup/ui/wiki/%C3%85rsr%C3%A4kning-and-slutr%C3%A4kning).
 
 ### Examples of property management
 * Pay bills
