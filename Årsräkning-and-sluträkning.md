@@ -10,4 +10,3 @@ Usually every trustee sends in a årsräkning for the whole year. So for example
 ## Examples
 Here are some examples for a årsräkning.
 * [Stockholm City](https://godman.stockholm/siteassets/god-man-formyndare-och-forvaltare/blanketter/arsrakning-slutrakningsblankett-tomma-rader-20210122-002.pdf)
-* Generated 
