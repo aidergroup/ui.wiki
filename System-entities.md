@@ -1,7 +1,7 @@
 | Name                | Description                                                                                                                 |
 |---------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Transaction         | A transaction from a bank, it can be imported from CSV, Tink or created manually by the trustee.                            |
-| Verification        | Entity connecting a transaction with a transactionAccount.                                                                  |
+| Verification        | Entity connecting a transaction with a VerificationAccount.                                                                 |
 | VerificationAccount | The account that the transaction is assigned to. For example: Rent or Salary                                                |
 | Attachment          | File, usually a receipt or invoice which is later connected to a transaction                                                |
 | Ticket              | A message sent from the trustee to the municipality or the other way around                                                 |
