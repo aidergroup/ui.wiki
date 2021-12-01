@@ -7,6 +7,8 @@ Usually every trustee sends in a årsredogörelse for the whole year. So for exa
 ## Fee (Arvode)
 The årsredogörelse is used to calculate how much economic compensation the trustee should get. The calculation is done by the municipality based on some values defined by the municipality. Refer to Sveriges Kommuner och Regioner (SKR) document listed [here](https://skr.se/skr/tjanster/cirkular/cirkular/2018/arvodenochersattningartillformyndaregodemanochforvaltare.25594.html) for more explanation how the fee is calculated.
 
+The trustee must explicitly apply for getting a fee.
+
 ## Who pays the fee?
 Who pays the fee depends on the principals assets and incomes. If the principal assets or incomes do not reach the limit, the municipality pays the fee to the trustee. See [this](https://goteborg.se/wps/portal/enhetssida/for-dig-som-ar-god-man-forvaltare-eller--formyndare/god-man-forvaltare-for-vuxna/arvode/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziTYzcDQy9TAy93f3MDQ0cQ4J8AwOMwoycPc30w8EKAgxdHA1NgAoMPAzdDBwDXc38g1xNDAx8TPWjiNFvgAIcDZyCjJyMDQzc_Y3I0Y9sEnH68SiIwm98QW4oEDgqAgByzd7G/#toc-2) for more information.
 
