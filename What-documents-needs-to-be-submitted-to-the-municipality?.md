@@ -3,7 +3,6 @@ What documents and attachments the trustee needs to submit to the municipality d
 Every municipality is different but in general these things need to be submitted:
 * Årsräkning
 * Årsredogörelse
-* Årsredogörelse
 * Yearly Statement from the principals bank (årsbesked/kontoutrdrag)
 * Yearly Statement from Skatteverket (if applicable) (Kontrolluppgifter)
 * Yearly Statement from Försäkringskassan (if applicable) (Kontrolluppgifter)
