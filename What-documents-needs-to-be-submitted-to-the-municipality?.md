@@ -8,6 +8,7 @@ Every municipality is different but in general these things need to be submitted
 * Yearly Statement from Försäkringskassan (if applicable) (Kontrolluppgifter)
 * Yearly Statement from Pensionsmyndigheten (if applicable) (Kontrolluppgifter)
 
+## In Aider
 Some of these are attached to a transaction in Aider and some are attached during the creation of the report (at the end of the period) in Aider.
 
 
