@@ -5,7 +5,7 @@ Every municipality is different but in general these things need to be submitted
 * Årsredogörelse
 * Yearly Statement from the principals bank (årsbesked/kontoutrdrag)
 * Yearly Statement from Skatteverket (if applicable) (Kontrolluppgifter)
-* Yearly Statement from Försärkingskassan (if applicable) (Kontrolluppgifter)
+* Yearly Statement from Försäkringskassan (if applicable) (Kontrolluppgifter)
 * Yearly Statement from Pensionsmyndigheten (if applicable) (Kontrolluppgifter)
 
 
