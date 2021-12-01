@@ -10,4 +10,4 @@ Every municipality is different but in general these things need to be submitted
 
 
 # Links
-* Se ”Blanketter” [here](https://godman.stockholm/du-som-ar-god-man/redovisa-uppdrag/)
+* See ”Blanketter” [here](https://godman.stockholm/du-som-ar-god-man/redovisa-uppdrag/)
