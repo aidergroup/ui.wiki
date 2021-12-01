@@ -15,4 +15,5 @@ The user then uses our generated .pdf to send to the municipality in the way the
 ## Examples
 Here are some examples for a årsräkning. Almost every municipality has their own .pdf or excel file for their årsräkning. Of course we will not try to create a template for every single one. We often refer to how Stockholm City does their because we find theirs to be pretty good.
 
+* [Aider](https://drive.google.com/file/d/1IemBkSzQFFz26ru5hYOAlwOERejdBxDU/view?usp=sharing)
 * [Stockholm City](https://godman.stockholm/siteassets/god-man-formyndare-och-forvaltare/blanketter/arsrakning-slutrakningsblankett-tomma-rader-20210122-002.pdf)
