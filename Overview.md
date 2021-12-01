@@ -1,4 +1,3 @@
-# Overview
 The assignment of being a godman/förvaltare consists of these three areas:
 1. Property Management (Förvalta egendom)
 2. Care provision (Sörja för person)
